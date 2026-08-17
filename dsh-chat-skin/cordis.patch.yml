@@ -1,0 +1,15 @@
+# dsh-chat-skin — bundle patch (reference)
+
+The web profile mounts this plugin through **its own live patch layer**
+(`~/.dsh/profiles/web/cordis.patch.yml`), not through `dsh.bundle` — that keeps
+registration live (no server restart):
+
+```yaml
+# ~/.dsh/profiles/web/cordis.patch.yml
+- insert:
+    - id: chat-skin
+      name: 'dsh-chat-skin'
+```
+
+The row id `chat-skin` is the Loader row; `name` is the package in the profile's
+`node_modules` (installed with `dsh plugin --profile web add <this-directory>`).

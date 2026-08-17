@@ -1,0 +1,28 @@
+{
+  "name": "dsh-chat-skin",
+  "version": "0.1.0",
+  "description": "DSH web plugin: chat-area font-size control (12–20px) + Claude DESIGN.md cream/coral skin toggle, with a toolbar in the top-right of the chat output area.",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "README.md",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}
